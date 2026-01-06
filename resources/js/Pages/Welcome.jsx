@@ -1,13 +1,10 @@
 import React from 'react';
+import MainLayout from '../Layouts/MainLayout';
 
-export default function Welcome({ user }) {
-    return (
-        <div style={{ padding: '40px', fontFamily: 'sans-serif' }}>
-            <h1>Halo dari React + FrankenPHP!</h1>
-            <p>Selamat datang, {user.name}.</p>
-            <button onClick={() => alert('React Berjalan!')} style={{ padding: '10px 20px', cursor: 'pointer' }}>
-                Klik Saya
-            </button>
-        </div>
-    );
-}
+const Welcome = () => {
+    return <h1>Isi Konten</h1>
+};
+
+Welcome.layout = page => <MainLayout children={page} />
+
+export default Welcome;
